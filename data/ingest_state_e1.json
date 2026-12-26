@@ -1,0 +1,220 @@
+{
+  "files": {
+    "ESP32-S3 Technical Reference Manual Version 1.7.pdf": {
+      "size": 15492072,
+      "mtime": 1771769389.6375856
+    },
+    "Module-Lattice-Based Key-Encapsulation Mechanism Standard.pdf": {
+      "size": 1252341,
+      "mtime": 1771769440.7776265
+    },
+    "Quantum Encryption Resilience Score (QERS) for MQTT, HTTP, and HTTPS under Post-Quantum Cryptography in Computer, IoT, and IIoT Systems.pdf": {
+      "size": 985288,
+      "mtime": 1771756792.5109496
+    },
+    "MQTT Version 5.0.pdf": {
+      "size": 1928173,
+      "mtime": 1771769453.9375322
+    },
+    "Toward the Quantum-Safe Web Benchmarking Post-Quantum TLS.pdf": {
+      "size": 742498,
+      "mtime": 1777289234.972615
+    },
+    "The Base16, Base32, and Base64 Data Encodings.pdf": {
+      "size": 24612,
+      "mtime": 1777290377.631088
+    },
+    "The analytic hierarchy process\u2014what it is and how it is used.pdf": {
+      "size": 1418470,
+      "mtime": 1777226289.0771182
+    },
+    "Sustainable IoT Applications Energy-Efficient Strategies and Green Computing Paradigms.pdf": {
+      "size": 736263,
+      "mtime": 1777290034.2130609
+    },
+    "Status Report on the Third Round of the NIST PQC Standardization Process.pdf": {
+      "size": 1508856,
+      "mtime": 1771768492.3829577
+    },
+    "Statistically Rigorous Java Performance Evaluation.pdf": {
+      "size": 1634166,
+      "mtime": 1777225910.0866778
+    },
+    "RFC 9420 The Messaging Layer Security (MLS) Protocol.pdf": {
+      "size": 1088997,
+      "mtime": 1771769517.208608
+    },
+    "Recommendation for Stateful Hash-Based Signature Schemes.pdf": {
+      "size": 872986,
+      "mtime": 1771769481.690819
+    },
+    "Quantum-Resistant and Secure MQTT Communication.pdf": {
+      "size": 889623,
+      "mtime": 1771756951.515948
+    },
+    "pqm4 Testing and Benchmarking NIST PQC on ARM Cortex-M4.pdf": {
+      "size": 420106,
+      "mtime": 1777225818.6709056
+    },
+    "NIST SP 800-207A A Zero Trust Architecture Model for Access Control in Cloud-Native Applications in Multi-Location Environments.pdf": {
+      "size": 1380107,
+      "mtime": 1777290275.1614969
+    },
+    "IoT Device Cybersecurity Capability Core Baseline.pdf": {
+      "size": 977531,
+      "mtime": 1777225645.6712966
+    },
+    "Guide for Conducting Risk Assessments.pdf": {
+      "size": 826897,
+      "mtime": 1777227222.4364974
+    },
+    "Gateway-Free LoRa Mesh on ESP32 Design, Self-Healing Mechanisms, and Empirical Performance.pdf": {
+      "size": 12112994,
+      "mtime": 1777224249.3624563
+    },
+    "Exploring the Capabilities of ESP32-S3 An Advanced IoT Development Board for Next-Generation Edge Computing.pdf": {
+      "size": 1254019,
+      "mtime": 1777225030.9686127
+    },
+    "Voice Controlled Application using ESP32.pdf": {
+      "size": 612170,
+      "mtime": 1777223872.3714797
+    },
+    "Side-Channel Power Trace Dataset for Kyber Pair-Pointwise Multiplication on Cortex-M4.pdf": {
+      "size": 355188,
+      "mtime": 1771756668.0240505
+    },
+    "Security and Privacy in IoT A Survey.pdf": {
+      "size": 1616441,
+      "mtime": 1777222184.3336675
+    },
+    "Resilience of Post-Quantum Cryptography in Lightweight IoT Protocols, A Systematic Review.pdf": {
+      "size": 1258969,
+      "mtime": 1771756988.2744422
+    },
+    "Post-Quantum Cryptosystems for Internet-of-Things, A Survey on Lattice-Based Algorithms.pdf": {
+      "size": 968784,
+      "mtime": 1771756154.6958623
+    },
+    "Post-Quantum Cryptography for Internet of Things, A Survey on Performance and Optimization.pdf": {
+      "size": 1225154,
+      "mtime": 1771756129.7374616
+    },
+    "Integrating Post-Quantum Cryptography and Blockchain to Secure Low-Cost IoT Devices.pdf": {
+      "size": 892000,
+      "mtime": 1771757411.9939458
+    },
+    "Toward Quantum-Resistant Fog-IoT Security, A Dual-Phase Framework with Chaotic Elliptic-Curve Diffie-Hellman and Post-Quantum Encryption.pdf": {
+      "size": 871846,
+      "mtime": 1771757126.8753834
+    },
+    "Side-channel Analysis of Lattice-based Post-quantumCryptography, Exploiting Polynomial Multiplication.pdf": {
+      "size": 1872799,
+      "mtime": 1771756577.4731922
+    },
+    "Post-Quantum Lightweight Key Sharing Protocol for Secure MQTT-Based IoT Networks.pdf": {
+      "size": 556154,
+      "mtime": 1777290712.7594142
+    },
+    "Post-Quantum Cryptography for IoT Networks A Survey on PQC Protocols.pdf": {
+      "size": 576956,
+      "mtime": 1777289910.5518506
+    },
+    "Lightweight cryptography for IoT A comprehensive survey of algorithms, implementations, and standardization.pdf": {
+      "size": 545696,
+      "mtime": 1777290164.383444
+    },
+    "A Comprehensive Review of Quantum-Resistant Architectures for Blockchain Security.pdf": {
+      "size": 683851,
+      "mtime": 1771757223.912542
+    },
+    "A Comprehensive Survey on Pre Versus Post Quantum Security Schemes for 5G-Enabled IoT Applications.pdf": {
+      "size": 4036043,
+      "mtime": 1777289632.9624827
+    },
+    "A Lightweight Key Agreement Protocol for V2X Communications Based on Kyber and Saber.pdf": {
+      "size": 2594632,
+      "mtime": 1771757535.2867072
+    },
+    "A comprehensive and realistic performance evaluation of post-quantum security for consumer IoT devices.pdf": {
+      "size": 2320675,
+      "mtime": 1777290002.07163
+    },
+    "A comprehensive side-channel leakage assessment of CRYSTALS-Kyber in IIoT.pdf": {
+      "size": 2366275,
+      "mtime": 1771756035.7576587
+    },
+    "AI VOICE ASSISTANT USING ESP32 AND CLOUD AI SERVICES.pdf": {
+      "size": 952595,
+      "mtime": 1777223849.682663
+    },
+    "Accelerating CRYSTALS-Kyber, High-Speed NTT Design with Optimized Pipelining and Modular Reduction.pdf": {
+      "size": 1293252,
+      "mtime": 1771756717.6928325
+    },
+    "An Optimized Instantiation of Post-Quantum MQTT protocol on 8-bit AVR Sensor Nodes.pdf": {
+      "size": 1442001,
+      "mtime": 1777290507.8057475
+    },
+    "Analytic hierarchy process An overview of applications.pdf": {
+      "size": 614602,
+      "mtime": 1777227048.3999534
+    },
+    "Benchmarking Fully Homomorphic Encryption Libraries in IoT Devices.pdf": {
+      "size": 1751049,
+      "mtime": 1771756312.79534
+    },
+    "Benchmarking NIST-Standardised ML-KEM and ML-DSA on ARM Cortex-M0+ Performance, Memory, and Energy on the RP2040.pdf": {
+      "size": 436242,
+      "mtime": 1777219436.6067498
+    },
+    "Benchmarking post-quantum cryptography in TLS.pdf": {
+      "size": 566382,
+      "mtime": 1777289469.47509
+    },
+    "CRYSTALS - Kyber A CCA-Secure Module-Lattice-Based KEM.pdf": {
+      "size": 343944,
+      "mtime": 1777290805.6770675
+    },
+    "Comparative Deep Learning-Based Side-Channel Analysis of an FPGA-Based CRYSTALS-Kyber NTT Accelerator.pdf": {
+      "size": 8936539,
+      "mtime": 1771756489.7473245
+    },
+    "Constrained Device Performance Benchmarking with the Implementation of Post-Quantum Cryptography.pdf": {
+      "size": 1725538,
+      "mtime": 1771756241.541821
+    },
+    "Cost-Effective IIoT Gateway Development Using ESP32 for Industrial Applications.pdf": {
+      "size": 1133783,
+      "mtime": 1777224300.2929497
+    },
+    "ECO-CRYSTALS, Efficient Cryptography CRYSTALS on Standard RISC-V ISA.pdf": {
+      "size": 2075372,
+      "mtime": 1771757451.6009333
+    },
+    "Efficient Implementation of CRYSTALS-KYBER Key Encapsulation Mechanism on ESP32.pdf": {
+      "size": 375787,
+      "mtime": 1771755298.407339
+    },
+    "Enhancing Vehicle IoT Security with PQC A Lightweight Approach for Encrypted Sensor Data Transmission.pdf": {
+      "size": 551297,
+      "mtime": 1777290556.8903434
+    },
+    "Evaluating Post-Quantum Cryptographic Algorithms on Resource-Constrained Devices.pdf": {
+      "size": 1060223,
+      "mtime": 1771756225.2172232
+    },
+    "IMPLEMENTASI SECURITY OFFLOADING PADA IOT GATEWAY MENGGUNAKAN MQTT OVER TLS DAN FIREWALL UNTUK MENGATASI KETERBATASAN KEAMANAN PERANGKAT IOT.pdf": {
+      "size": 632455,
+      "mtime": 1777224632.351145
+    },
+    "Multiple Attribute Decision Making Methods and Applications A State-of-the-Art Survey.pdf": {
+      "size": 590966,
+      "mtime": 1777227623.5780652
+    },
+    "RANCANG BANGUN MODBUS GATEWAY BERBASIS IOT DENGAN KONFIGURASI DINAMIS MELALUI APLIKASI MOBILE MENGGUNAKAN BLE 4.2 UNTUK MONITORING PERANGKAT DI INDUSTRI.pdf": {
+      "size": 441847,
+      "mtime": 1777224216.6935537
+    }
+  }
+}

@@ -1,0 +1,124 @@
+Source: Multiple Attribute Decision Making Methods and Applications A State-of-the-Art Survey.pdf
+Total chunks: 30
+================================================================================
+
+[Page 1, Chunk 0]
+Lecture Notes In Economics and Mathematical Systems (Vol. 1-15: Lecture Notes in Operations Research and Mathematical Economics, Vol. 16-59: Lecture Notes in Operations Research and Mathematical Systems) For information about Vols. 1-29. please contact your bookseller or Springer-Verlag Vol. 30: H. Noltemeler, Sens1tlvltatsanalyse bel diskreten linearen Optimierungsproblemen VI. 102 Seilen 1970 Vol 31. M Kühlmeyer. Die nichtzentrale t·Verteilung 11. 106 Sei' ten. 1970 Vol. 32 F. Bartholomes und G Hotl, HOTTlomorphlsmen und Re­ duktionen linearer Sprachen. XII. 143 Sel!en. 1970. DM 18.- VoL 33: K. Hmderer, Foundatlons of Non-stationary Dynamlc Pro· gramming wlth Discrete Time Parameter. VI, 160 pages 1970 Vol. 34. H. Störmer, Semt-Markoff-Prozesse mit endlich vielen Zuständen. Theorie und Anwendungen. VII. 128 Selten 1970 Vol. 35 F. Ferschl. Markovketten VI. 168 Selten. 1970 Vol.36 M J. P Magili. On a General Economlc Theory of Motion VI. 95 pages. 1970 Vol. 37 H Müller-Merbach. On Round-Off Errors In Linear Pro­ grammlng. V. 48 pages. 1970 Vol 38 Statistische Methoden I Herausgegeben von E Walter VIII. 338 Selten. 1970 Vol. 39 Statistische Methoden II Herausgegeben von E Walter
+--------------------------------------------------------------------------------
+
+[Page 1, Chunk 1]
+Round-Off Errors In Linear Pro­ grammlng. V. 48 pages. 1970 Vol 38 Statistische Methoden I Herausgegeben von E Walter VIII. 338 Selten. 1970 Vol. 39 Statistische Methoden II Herausgegeben von E Walter IV. 157 Selten. 1970 Vol. 40 H Drygas. The Coordlnate-Free Approach to Gauss­ Markov Estlmaflon. VIII. 113 pages. 1970 Vol.41 U, Uelng, Zwei Lösungsmethoden fur nichtkonvexe Pro­ grammlerungsprobleme iV, 92 Seiten. 1971 \/01.42 A. \/, Balaknshnan, Introductlon to OptlfTilzatlon Theory In a Hilber! Space. IV. 153 pages 1971 Voi. 43. J. A. Morales. Bayeslan Full Information Structural Analy­ SIS VI. 154 pages. 1971 Vol 44 G. Felchtmger. Stochastische Modelie demogr.qphlscher Prozesse. IX. 404 Seifen. 1971. Val. 45 K. Wendler. Hauptaustauschschntte (Pnnclpal PlvotlngJ 11. 64 Seilen 1971 Vol. 46: C. Boucher. Le<;:ons sur la theorie des autornates ma­ themallques. VIII. 193 pages. 1971 Vol. 47' H. A. Nour Eldln. Optimierung linearer Regelsysteme mit quadratischer ZIelfunktion. VIII. 163 Selten 1971 Vol 48 M. Constarr .. FORTRAN für Anfänger 2. Auflage. VI. 148 Selten. 1973 Vol. 49: Ch. Schneeweiß. Regelungstechnische stochastische Opllmlerungsverfahren. XI. 254 Selten. 1971 Val. 50:
+--------------------------------------------------------------------------------
+
+[Page 1, Chunk 2]
+Selten 1971 Vol 48 M. Constarr .. FORTRAN für Anfänger 2. Auflage. VI. 148 Selten. 1973 Vol. 49: Ch. Schneeweiß. Regelungstechnische stochastische Opllmlerungsverfahren. XI. 254 Selten. 1971 Val. 50: Unternehmensforschung Heute - ÜbersIchtsvorträge der Züricher Tagung von SVOR und DGU. September 1970. Heraus­ gegeben von M. Beckmann. IV. 133 Selten 1971 Vol. 51: Digitale Simulation Herausgegeben von K. Bauknecht und W Nef. IV. 207 Seiten. 1971. Vol. 52: Invariant Imbeddlng. Proceedmgs 1970. Edlted by R. E Bellman and E D. Denman. IV. 148 pages. 1971. Vol. 53: J. Rosenmüller. Kooperative Spiele und Märkte. 111. 152 Seiten. 1971 Vol. 54: C. C. von Welzsäcker. Steady State Capltal Theory. 111. 102 pages. 1971 Vol. 55: P A. V. B. Swamy. Statlstlcal Inference In Random Coef­ flcient Regression Models. VIII. 209 pages. 1971 Vol. 56: Mohamed A EI·Hodlrl. Constrained Extrema. Introductlon to the Dlfferenllable Case with Economlc Appllcaflons. 111. 130 pages. 1971 Vol. 57: E. Freund. ZeitvarIable Mehrgrößensysteme. VII1.160 Sei­ ten. 1971. VoL 58 P. B. Hagelschuer. TheOrie der linearen Dekomposition. VII. 191 Selten 1971 Vol. 59 J. A. Hc:nson. Growth Irl Open Economles. V. 128 pages 1971
+--------------------------------------------------------------------------------
+
+[Page 1, Chunk 3]
+Iable Mehrgrößensysteme. VII1.160 Sei­ ten. 1971. VoL 58 P. B. Hagelschuer. TheOrie der linearen Dekomposition. VII. 191 Selten 1971 Vol. 59 J. A. Hc:nson. Growth Irl Open Economles. V. 128 pages 1971 Vol 60 H. Hauptmann, Schätz- und Kontrolltheorie In stetigen dynamischen Wirtschafts modellen V. 104 Selten 1971 Vol. 61 : K. H. F. Meyer, Wartesysteme mit vanabler BearbeItungs­ rate. VII. 314 Selten. 1971 Vol. 62' W. Krelle u. G. Gablsch unter Mitarbeit von J. Burger­ meister. WachstumstheorIe. VII. 223 Selten. 1972. Vol. 63 J Kohlas. Monte Carlo Simulation Im Operations Re­ search. VI. 162 Selten 1972 Vol. 64 P Gessner u K. Spremann. Optimierung In Funktionen­ räumen. IV. 120 Selten. 1972 Vol 65 W. Everllng, Exerclses In Computer Systems AnalysIs VIII. 184 pages 1972 Val. 66: F. Bauer. P. Garabedtan and 0 Korn. Supercntlcal Wing Sectlons. V. 211 pages. 1972 Vol. 67' I. V. Glrsanov. Lectures on Mathematical Theory of Extremum Problems. V. 136 pages. 1972 Vol. 68 J Loeckx. Computabdlty and Decldabdlty An Introductlon for Students of Computer SClence. VI. 76 pages 1972. Vol 69: S. Ashour. Sequenclng Theory. V. 133 pages 1972 Vol. 70: J P. Brown. The Economlc Effects of Floods.
+--------------------------------------------------------------------------------
+
+[Page 1, Chunk 4]
+abdlty and Decldabdlty An Introductlon for Students of Computer SClence. VI. 76 pages 1972. Vol 69: S. Ashour. Sequenclng Theory. V. 133 pages 1972 Vol. 70: J P. Brown. The Economlc Effects of Floods. Investlga­ tions of a Stochastlc Model of Rational Investment. Behavlor In the Face of Floods. V. 87 pages. 1972 Vol. 71 R. Henn und O. OPltZ. Konsum- und ProduktionstheorIe II V. 134 Selten. 1972 Vol. 72. T. P Bagchl and J G. C. Templeton. Numerlcal Methods ,n Markov Cha,"s and Bulk Queues. XI. 89 pages. 1972. Val. 73: H. Klendl. Suboptimale Regler mit abschnittweise linearer Struktur. VI. 146 Selten. 1972 Vol. 74: F. Pokropp. Aggregation von Produktionsfunktionen. VI. 107 Selten. 1972. Vol. 75: GI-Gesellschaft für Informatik e.V. Bericht Nr. 3. 1 Fach­ tagung über Programmiersprachen' München, 9.-11. März 1971 Herausgegeben im Auftrag der Gesellschaft für Informarl,k von H Langmaack und M. Paul. VII. 280 Seifen. 1972 Vol. 76: G. Fandei. Optimale Entscheidung bel mehrfacher Ziel­ setzung. 11. 121 Selten. 1972. Vol. 77: A Auslender. Problemes de Minimax via l'Analyse Con­ vexe et les Inegalit8s Vanatlonelles: Theone et Aigorithmes. VII. 132 pages. 1972. Vol. 78: GI-Gesellschaft für
+--------------------------------------------------------------------------------
+
+[Page 1, Chunk 5]
+ung. 11. 121 Selten. 1972. Vol. 77: A Auslender. Problemes de Minimax via l'Analyse Con­ vexe et les Inegalit8s Vanatlonelles: Theone et Aigorithmes. VII. 132 pages. 1972. Vol. 78: GI-Gesellschaft für Informatik e.V 2. Jahrestagung. Karls­ ruhe. 2.-4. Oktober 1972. Herausgegeben im Auftrag der Gesell­ schaft für Informatik von P Deussen. XI. 576 Selten. 1973 Vol. 79: A. Berman, Cones, Matrices and Mathematical Program­ mlng. V. 96 pages. 1973. Vol. 80: Internatlona! Seminar on Trends In Mathemat!cal Model Img. Venlce. 13-18 December 1971. Edlted by N. Hawkes VI 288 pages. 1973. Vol. 81: Advanced Course on Software Engineering. Edlted by F L Bauer. XII. 545 pages. 1973. Vol. 82: R Saeks. Resolution Space. Operators and Systems X 267 pages. 1973 continuation on page 231
+--------------------------------------------------------------------------------
+
+[Page 1, Chunk 6]
+1973. Vol. 81: Advanced Course on Software Engineering. Edlted by F L Bauer. XII. 545 pages. 1973. Vol. 82: R Saeks. Resolution Space. Operators and Systems X 267 pages. 1973 continuation on page 231
+--------------------------------------------------------------------------------
+
+[Page 2, Chunk 0]
+Lectu re Notes in Economics and Mathematical Systems Managing Editors: M. Beckmann and H. P. Künzi 186 Ching-Lai Hwang Kwangsun Yoon Multiple Attribute Decision Making Methods and Applications A State-of-the-Art Survey Springer-Verlag Berlin Heidelberg New York 1981
+--------------------------------------------------------------------------------
+
+[Page 2, Chunk 1]
+ors: M. Beckmann and H. P. Künzi 186 Ching-Lai Hwang Kwangsun Yoon Multiple Attribute Decision Making Methods and Applications A State-of-the-Art Survey Springer-Verlag Berlin Heidelberg New York 1981
+--------------------------------------------------------------------------------
+
+[Page 3, Chunk 0]
+editorial Board H. Albach A V. Balakrishnan M. Beckmann (Managing Editor) P. Dhrymes J. Green W. Hildenbrand W. Krelle H. P. Künzi (Managing Editor) K Ritter R. Sato H. Schelbert P. Schönfeld Managing Editors Prof. Dr. M. Beckmann Brown University Providence, RI 02912/USA Authors Ching-Lai Hwang Dept of Industrial Engineering Durland Hall Kansas State University Manhattan, KS 66506/USA Prof. Dr. H. P. Künzi Universität Zürich CH-8090 Zürich/Schweiz Kwangsun Yoon Dept. of Industrial Engineering and Management Science Fairleigh Dickinson University T eaneck, NJ 07666/USA AMS Subject Classifications (1970): 90-02, 90B99, 90C99 ISBN-13: 978-3-540-10558-9 001: 10.1007/978-3-642-48318-9 e-ISBN-13: 978-3-642-48318-9 This work is subject to copyright. All rights are reserved, whether the whole or part of the material is concerned, specifically those of translation, reprinting, re-use of illustrations, broadcasting, reproduction by photocopying machine or similar means, and storage in data banks. Under § 54 of the German Copyright Law where copies are made for other than private use, a fee is payable to 'Verwertungsgesellschaft Wort', Munieh. © by Springer·Verlag Berlin Heidelberg 1981
+--------------------------------------------------------------------------------
+
+[Page 3, Chunk 1]
+banks. Under § 54 of the German Copyright Law where copies are made for other than private use, a fee is payable to 'Verwertungsgesellschaft Wort', Munieh. © by Springer·Verlag Berlin Heidelberg 1981 Softcover reprint ofthe hardcover 1st edition 1981 2142/3140-5432
+--------------------------------------------------------------------------------
+
+[Page 3, Chunk 2]
+de for other than private use, a fee is payable to 'Verwertungsgesellschaft Wort', Munieh. © by Springer·Verlag Berlin Heidelberg 1981 Softcover reprint ofthe hardcover 1st edition 1981 2142/3140-5432
+--------------------------------------------------------------------------------
+
+[Page 4, Chunk 0]
+PREFACE This mono graph is intended for an advanced undergraduate or graduate course as weIl as for the researchers who want a compilation of developments in this rapidly growing field of operations research. This is a sequel to our previous work entitled "Multiple Objective Decision Making--Methods and Applications: A State-of-the-Art Survey," (No. 164 of the Lecture Notes). The literature on methods and applications of Multiple Attribute Decision Making (MADM) has been reviewed and classified systematically. This study provides readers with a capsule look into the existing methods, their char- acteristics, and applicability to analysis of MADM problems. The basic MADM concepts are defined and a standard notation is introduced in Part 11. Also introduced are foundations such as models for MADM, trans- formation of attributes, fuzzy decision rules, and methods for assessing weight. A system of classifying seventeen major MADM methods is presented. These methods have been proposed by researchers in diversified disciplines; half of them are classical ones, but the other half have appeared recently. The basic concept, the computational procedure, and the characteristics of each of
+--------------------------------------------------------------------------------
+
+[Page 4, Chunk 1]
+y researchers in diversified disciplines; half of them are classical ones, but the other half have appeared recently. The basic concept, the computational procedure, and the characteristics of each of these methods are presented concisely in Part 111. The computational procedure of each method is illustrated by solving a simple numerical example. Part IV of the survey deals with the applications of these MADM methods. The literature has been classified into selection of commodity, site, people, project, public facility, etc. A summary of each reference on applications is given.
+--------------------------------------------------------------------------------
+
+[Page 4, Chunk 2]
+e applications of these MADM methods. The literature has been classified into selection of commodity, site, people, project, public facility, etc. A summary of each reference on applications is given.
+--------------------------------------------------------------------------------
+
+[Page 5, Chunk 0]
+IV A choice rule for MADM methods, a unified approach to MADM problems, and proposed future study are presented in Part v. An updated bibliographical listing of twenty-five books, monographs or conference proceedings, and about 500 selected papers, reports or theses is presented. We are indebted to the outstanding pioneering survey of this field done by Dr. Kenneth R. MacCrimmon in 1968 and 1973; and to Professors Doris Grosh, Wil1iam Schenck-Ham1in and P. L. Yu for their various comments and suggestions. The first draft was used in the first author's Spring 1980 c1ass of "Advanced Topics in Operations Research." Da1e G. Finkner, M. H. Lee, M. J. Lin, Cynthia S. McCahon, K. S. Raju, and Larry M. Strecker have tested and critica11y evaluated many methods. Special thanks are due to Merla Oppy for typing and Jean Burnham for editing. This study was part1y supported by the Office of Nava1 Research, and Department of Energy. C. L. Hwang Kansas State University Manhattan, Kansas Fall 1980 Kwangsun Yoon Fair1eigh Dickinson University Teaneck, New Jersey Fall 1980
+--------------------------------------------------------------------------------
+
+[Page 5, Chunk 1]
+ed by the Office of Nava1 Research, and Department of Energy. C. L. Hwang Kansas State University Manhattan, Kansas Fall 1980 Kwangsun Yoon Fair1eigh Dickinson University Teaneck, New Jersey Fall 1980
+--------------------------------------------------------------------------------
+
+[Page 6, Chunk 0]
+TABLE OF CONTENTS I. INTRODUCTION 11. BASIC CONCEPTS AND FOUNDATIONS 1 . Definitions 2. l.1 Terms for MCDM Environment 1.2 MCDM Solutions Models for MADM 2.1 2.2 Noncompensatory Model Compensatory Model 3. Transformation of Attributes 3.1 Guantification of Fuzzy Attributes 3.2 Norma1ization 4. Fuzzy Decision Ru1es 4.1 4.2 Definition of Fuzzy Set Some Basic Operations of Fuzzy Sets 5. Methods for Assessing Weight 5.1 Eigenvector Method 5.2 Weighted Least Square Method 5.3 Entropy Method 5.4 LINMAP 111. METHODS FOR MULTIPLE ATTRIBUTE DECISION MAKING 1. Methods for No Preference Information Given 1.1.1 Dominance 1.1.2 Maximin 1.1.3 Maximax Page 1 16 16 16 18 24 24 25 26 27 29 32 33 35 41 41 48 52 57 58 58 58 61 64
+--------------------------------------------------------------------------------
+
+[Page 6, Chunk 1]
+ULTIPLE ATTRIBUTE DECISION MAKING 1. Methods for No Preference Information Given 1.1.1 Dominance 1.1.2 Maximin 1.1.3 Maximax Page 1 16 16 16 18 24 24 25 26 27 29 32 33 35 41 41 48 52 57 58 58 58 61 64
+--------------------------------------------------------------------------------
+
+[Page 7, Chunk 0]
+VI 2. Methods for Information on Attribute Given 2.1 Methods for Standard Level of Attribute Given 2.1.1 Conjunctive Method (Satisficing Method) 2.1.2 Disjunctive Method 2.2 Methods for Ordina1 Preference of Attribute Given 2.2.1 Lexicographic Method 2.2.2 Elimination By Aspects 2.2.3 Permutation Method 2.3 Methods for Cardina1 Preference of Attribute Given 2.3.1 Linear Assignment Method 2.3.2 Simple Additive Weighting Method 2.3.3 Hierarchica1 Additive Weighting Method 2.3.4 ELECTRE Method 2.3.5 TOPSIS 2.4 Methods for Marginal Rate of Substitution of Attributes 2.4.1 Hierarchica1 Tradeoffs 3. Methods for Information on Alternative Given 3.1 3.2 Methods for Pairwise Preference Given 3.1.1 3.1.2 LINMAP Interactive Simple Additive Weighting Method Method for Pairwise Proximity Given 3.2.1 Multidimensional Sca1ing with Ideal Point IV. APPLICATIONS 1. Commodity Se1ection 2. Faci1ity Location (Siting) Se1ection 3. Personne1 Se1ection Given Page 67 68 68 71 73 74 77 84 92 93 99 104 115 128 141 146 153 153 154 168 176 177 192 192 195 197
+--------------------------------------------------------------------------------
+
+[Page 7, Chunk 1]
+PLICATIONS 1. Commodity Se1ection 2. Faci1ity Location (Siting) Se1ection 3. Personne1 Se1ection Given Page 67 68 68 71 73 74 77 84 92 93 99 104 115 128 141 146 153 153 154 168 176 177 192 192 195 197
+--------------------------------------------------------------------------------
+
+[Page 8, Chunk 0]
+V. VII 4. Project Se1ection 4.1 Environmenta1 P1anning 4.2 Land Use P1anning 4.3 R & D Project 4.4 Water Resources P1anning 4.5 Misce11aneous s. Public Facility Selection CONCLUDING REMARKS On MADM Methods Classification On App1ications of MADM On Multiple O.'Jjective Decision Making (MODM) Methods On Multiattribute Utility Theory (MAUT) A Choice Rule for MADM Methods A Unified Approach to MADM On Future Study VI. BIBLIOGRAPHY Books, Monographs, and Conference Proceedings Journal Artic1es, Technica1 Reports, and Theses Page 198 198 200 201 202 202 204 207 207 207 207 208 210 213 222 226 226 228
+--------------------------------------------------------------------------------
+
+[Page 8, Chunk 1]
+Future Study VI. BIBLIOGRAPHY Books, Monographs, and Conference Proceedings Journal Artic1es, Technica1 Reports, and Theses Page 198 198 200 201 202 202 204 207 207 207 207 208 210 213 222 226 226 228
+--------------------------------------------------------------------------------
+
+[Page 9, Chunk 0]
+LIST OF FIGURES Figure Title 1.1 A taxonomy of methods for multiple attribute decision making 2.1 Decision variable space representation of the feasible area of Examples 1 and 2 2.2 Objective function space representation of the feasible area of Example 1 2.3 Objective function space representation of the feasible area of Example 2 2.4 Assignment of values for an interval scale 2.5 Fuzzy subset B induced by a mapping 3.1 Expected number of nondominated alternatives 3.2 A graphical representation of aspects in the three-alternative case 3.3 3.4 3.5 3.6 3.7 3.8 3.9 3.10 3.11 3.12 3.13 Graphical presentation of Table 3.1 A hierarchy for priorities of fighter aircrafts A hierarchy of overall well-being Euclidean distances to the ideal and negative-ideal solutions in two-dimensional space Typical indifference curves observed in TOPSIS The marginal rate of substitution as a function of Xl and X2 A set of indifference curves between MPG and the space of passenger compartment A set of indifference curves between maximum speed and reliability A set of indifference curves between maximum payload and ferry range A set of indifference curves between cost and maneuverability An ascending curve
+--------------------------------------------------------------------------------
+
+[Page 9, Chunk 1]
+rence curves between maximum speed and reliability A set of indifference curves between maximum payload and ferry range A set of indifference curves between cost and maneuverability An ascending curve on the initial configuration showing the value of d .. 1J 9 20 21 22 28 39 60 80 91 105 112 129 140 142 144 148 150 151 180
+--------------------------------------------------------------------------------
+
+[Page 9, Chunk 2]
+t of indifference curves between cost and maneuverability An ascending curve on the initial configuration showing the value of d .. 1J 9 20 21 22 28 39 60 80 91 105 112 129 140 142 144 148 150 151 180
+--------------------------------------------------------------------------------
+
+[Page 10, Chunk 0]
+x Figure Title 3.14 A perfect configuration 3.15 Two dimensional configuration for 11 car models 3.16 Two dimensional configuration by the ALSCAL program for 7 candidates 5.1 A taxonomy of methods for multiple objective decision making 5.2 MADM method specification chart 5.3 A process diagram for unified approach to multiple attribute decision making 5.4 The partially ordered set of Table 5.5 page 181 184 189 209 211 215 223
+--------------------------------------------------------------------------------
+
+[Page 10, Chunk 1]
+making 5.2 MADM method specification chart 5.3 A process diagram for unified approach to multiple attribute decision making 5.4 The partially ordered set of Table 5.5 page 181 184 189 209 211 215 223
+--------------------------------------------------------------------------------
+
+[Page 11, Chunk 0]
+LIST OF TABLES Table Title 1.1 MADM vs MODM 1.2 Classification of books, monographs and conference proceedings 1.3 Classification of references on multiple attribute decision making 1.4 List of journals relevant to MADM 2.1 A fighter aircraft selection problem 2.2 The scale and its description 2.3 Wealth comparison matrix 2.4 Normalized wealth eigenvector 2.5 Comparison of numerical results for wealth comparison matrix 3.1 The best order for the different w's 3.2 Overall satisfaction with job 3.3 Comparison of jobs with respect to six attributes 3.4 Rank order of dissimilarities between pairs of car models 3.5 Rank order of dissimilarities between pairs of candidates 3.6 Multiple regression of each attribute on configuration dimensions 4.1 Classification of references on applications 5.1 Preference rankings by four MADM methods 5.2 Majority vote between alternatives 5.3 Preference ranking by four MADM methods 5.4 Majority vote between alternatives 5.5 Aggregate preference ranking from three techniques 4 7 10 13 18 45 46 46 51 90 110 110 185 187 190 193 218 218 221 221 223
+--------------------------------------------------------------------------------
+
+[Page 11, Chunk 1]
+rence ranking by four MADM methods 5.4 Majority vote between alternatives 5.5 Aggregate preference ranking from three techniques 4 7 10 13 18 45 46 46 51 90 110 110 185 187 190 193 218 218 221 221 223
+--------------------------------------------------------------------------------
+

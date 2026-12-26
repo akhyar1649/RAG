@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pdf-rag": {
+      "command": "/home/me/projects/MCP/RAG/.venv/bin/python",
+      "args": ["-m", "rag_pdf.mcp_server"]
+    }
+  }
+}

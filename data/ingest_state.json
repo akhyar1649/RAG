@@ -1,0 +1,76 @@
+{
+  "files": {
+    "A comprehensive and realistic performance evaluation of post-quantum security for consumer IoT devices.pdf": {
+      "size": 2320675,
+      "mtime": 1777290002.07163
+    },
+    "Accelerating CRYSTALS-Kyber, High-Speed NTT Design with Optimized Pipelining and Modular Reduction.pdf": {
+      "size": 1293252,
+      "mtime": 1771756717.6928325
+    },
+    "A Comprehensive Review of Quantum-Resistant Architectures for Blockchain Security.pdf": {
+      "size": 683851,
+      "mtime": 1771757223.912542
+    },
+    "A Comprehensive Survey on Pre Versus Post Quantum Security Schemes for 5G-Enabled IoT Applications.pdf": {
+      "size": 4036043,
+      "mtime": 1777289632.9624827
+    },
+    "AI VOICE ASSISTANT USING ESP32 AND CLOUD AI SERVICES.pdf": {
+      "size": 952595,
+      "mtime": 1777223849.682663
+    },
+    "A comprehensive side-channel leakage assessment of CRYSTALS-Kyber in IIoT.pdf": {
+      "size": 2366275,
+      "mtime": 1771756035.7576587
+    },
+    "A Lightweight Key Agreement Protocol for V2X Communications Based on Kyber and Saber.pdf": {
+      "size": 2594632,
+      "mtime": 1771757535.2867072
+    },
+    "An Optimized Instantiation of Post-Quantum MQTT protocol on 8-bit AVR Sensor Nodes.pdf": {
+      "size": 1442001,
+      "mtime": 1777290507.8057475
+    },
+    "Analytic hierarchy process An overview of applications.pdf": {
+      "size": 614602,
+      "mtime": 1777227048.3999534
+    },
+    "Benchmarking Fully Homomorphic Encryption Libraries in IoT Devices.pdf": {
+      "size": 1751049,
+      "mtime": 1771756312.79534
+    },
+    "Benchmarking NIST-Standardised ML-KEM and ML-DSA on ARM Cortex-M0+ Performance, Memory, and Energy on the RP2040.pdf": {
+      "size": 436242,
+      "mtime": 1777219436.6067498
+    },
+    "Benchmarking post-quantum cryptography in TLS.pdf": {
+      "size": 566382,
+      "mtime": 1777289469.47509
+    },
+    "CRYSTALS - Kyber A CCA-Secure Module-Lattice-Based KEM.pdf": {
+      "size": 343944,
+      "mtime": 1777290805.6770675
+    },
+    "Comparative Deep Learning-Based Side-Channel Analysis of an FPGA-Based CRYSTALS-Kyber NTT Accelerator.pdf": {
+      "size": 8936539,
+      "mtime": 1771756489.7473245
+    },
+    "Constrained Device Performance Benchmarking with the Implementation of Post-Quantum Cryptography.pdf": {
+      "size": 1725538,
+      "mtime": 1771756241.541821
+    },
+    "Cost-Effective IIoT Gateway Development Using ESP32 for Industrial Applications.pdf": {
+      "size": 1133783,
+      "mtime": 1777224300.2929497
+    },
+    "Sustainable IoT Applications Energy-Efficient Strategies and Green Computing Paradigms.pdf": {
+      "size": 736263,
+      "mtime": 1777290034.2130609
+    },
+    "ECO-CRYSTALS, Efficient Cryptography CRYSTALS on Standard RISC-V ISA.pdf": {
+      "size": 2075372,
+      "mtime": 1771757451.6009333
+    }
+  }
+}

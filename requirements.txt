@@ -1,0 +1,6 @@
+chromadb
+google-genai
+mcp
+pypdf
+python-dotenv
+tqdm
